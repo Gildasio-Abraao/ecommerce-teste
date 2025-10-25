@@ -1,36 +1,95 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Fake Store E-commerce
 
-## Getting Started
+Um e-commerce moderno desenvolvido com Next.js, TypeScript e Tailwind CSS.
 
-First, run the development server:
+## 🚀 Tecnologias
+
+Este projeto foi desenvolvido com as seguintes tecnologias:
+
+- [Next.js](https://nextjs.org/) (v16.0.0) - Framework React para produção
+- [TypeScript](https://www.typescriptlang.org/) - Tipagem estática
+- [Tailwind CSS](https://tailwindcss.com/) - Framework CSS utilitário
+- [ESLint](https://eslint.org/) - Linting de código
+- [Prettier](https://prettier.io/) - Formatação de código
+- [Axios](https://axios-http.com/) - Cliente HTTP
+
+## 💻 Pré-requisitos
+
+Antes de começar, você precisa ter instalado em sua máquina:
+
+- [Node.js](https://nodejs.org/en/) (versão 18 ou superior)
+- [npm](https://www.npmjs.com/) (geralmente vem com Node.js)
+
+## 🏃‍♂️ Executando o projeto
+
+1. Clone o repositório
+
+```bash
+git clone [url-do-repositorio]
+cd ecommerce-teste
+```
+
+2. Instale as dependências
+
+```bash
+npm install
+```
+
+3. Execute o servidor de desenvolvimento
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+O projeto estará disponível em [http://localhost:3000](http://localhost:3000)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 📁 Estrutura do Projeto
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```
+ecommerce-teste/
+├── public/           # Arquivos estáticos
+├── src/
+│   ├── app/         # Rotas e layouts do Next.js App Router
+│   ├── components/  # Componentes React reutilizáveis
+│   │   ├── Product/   # Componentes relacionados a produtos
+│   │   └── ...
+│   ├── helper/      # Funções auxiliares
+│   ├── hooks/       # Custom hooks React
+│   └── types/       # Definições de tipos TypeScript
+├── .editorconfig    # Configurações do EditorConfig
+├── .eslintrc.js     # Configurações do ESLint
+├── .prettierrc      # Configurações do Prettier
+├── next.config.ts   # Configurações do Next.js
+├── tailwind.config.js # Configurações do Tailwind CSS
+└── tsconfig.json    # Configurações do TypeScript
+```
 
-## Learn More
+## 📝 Scripts Disponíveis
 
-To learn more about Next.js, take a look at the following resources:
+- `npm run dev` - Inicia o servidor de desenvolvimento
+- `npm run build` - Cria a build de produção
+- `npm run start` - Inicia o servidor de produção
+- `npm run lint` - Executa o linter e corrige problemas
+- `npm run format` - Formata o código com Prettier
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🔧 Configurações de Desenvolvimento
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+O projeto inclui várias configurações para melhorar a experiência de desenvolvimento:
 
-## Deploy on Vercel
+- **EditorConfig**: Mantém a consistência do estilo de código entre diferentes editores
+- **ESLint**: Garante a qualidade do código e previne erros
+- **Prettier**: Formata o código automaticamente
+- **TypeScript**: Oferece tipagem estática para prevenção de erros
+- **Tailwind CSS**: Utilizado para estilização com classes utilitárias
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🤝 Como Contribuir
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+1. Faça um fork do projeto
+2. Crie uma branch para sua feature (`git checkout -b feature/AmazingFeature`)
+3. Commit suas mudanças (`git commit -m 'Add some AmazingFeature'`)
+4. Push para a branch (`git push origin feature/AmazingFeature`)
+5. Abra um Pull Request
+
+## 📄 Licença
+
+Este projeto está sob a licença MIT. Veja o arquivo [LICENSE](LICENSE) para mais detalhes.
