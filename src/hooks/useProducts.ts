@@ -28,7 +28,7 @@ export function useProducts(initialProducts: IProduct[] = []) {
   }, [initialProducts.length]);
 
   useEffect(() => {
-    async function loadCats() {
+    async function loadCategories() {
       try {
         const productsCategories = await api.fetchCategories('/products/categories');
 
@@ -37,7 +37,8 @@ export function useProducts(initialProducts: IProduct[] = []) {
         console.error(e);
       }
     }
-    loadCats();
+
+    loadCategories();
   }, []);
 
   const filtered = useMemo(() => {

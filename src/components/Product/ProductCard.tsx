@@ -6,6 +6,8 @@ export function ProductCard(product: IProduct) {
     <div
       key={product.id}
       className="bg-white rounded-lg shadow-md overflow-hidden hover:shadow-xl transition-shadow duration-300 flex flex-col"
+      data-product-id={product.id}
+      data-product-name={product.title}
     >
       <div className="relative h-64 overflow-hidden bg-gray-200">
         <Image
@@ -27,7 +29,7 @@ export function ProductCard(product: IProduct) {
             R$ {product.price.toFixed(2).replace('.', ',')}
           </p>
 
-          <button className="w-full bg-green-600 hover:bg-green-800 text-white font-semibold py-3 px-4 rounded-lg transition-colors duration-200 active:scale-95 transform cursor-pointer">
+          <button className="w-full bg-[#53a08e] hover:bg-[#4c8f7f] text-white font-semibold py-3 px-4 rounded-lg transition-colors duration-200 active:scale-95 transform cursor-pointer">
             Comprar
           </button>
         </div>

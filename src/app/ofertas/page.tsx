@@ -8,14 +8,13 @@ import { useProducts } from '@/hooks/useProducts';
 import { ReactElement } from 'react';
 
 export default function Ofertas(): ReactElement {
-  const { products, total, loadMore, hasMore, loading, categories, setCategory, category } =
-    useProducts([]);
+  const { products, total, loadMore, hasMore, loading, categories, setCategory, category } = useProducts([]);
 
   return (
     <Layout>
       <Banner
         imageURL="/banner-moda.jpg"
-        title="Super Ofertas"
+        title="Ofertas da Semana"
         description="Até 50% de desconto em produtos selecionados"
         alt="Moda"
       />
@@ -43,7 +42,7 @@ export default function Ofertas(): ReactElement {
         <div className="mt-6 flex items-center justify-center">
           <button
             onClick={loadMore}
-            className="px-4 py-2 bg-gray-400 text-white rounded-md hover:bg-gray-500 focus:outline-none cursor-pointer"
+            className="px-4 py-2 bg-[#7ebea3] text-white rounded-md hover:bg-[#7ebea3] focus:outline-none cursor-pointer"
           >
             Carregar mais
           </button>
